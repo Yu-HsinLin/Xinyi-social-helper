@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信義區公所社會課 服務小幫手</title>
+<meta name="claude:search" content="給長輩使用的社會課問答聊天機器人。使用者可以點分類或直接打字、用說的提問，小幫手根據公所知識庫用白話短短回答，需要時再按按鈕看更詳細的說明、資料來源與聯絡分機。大字、高對比，像公所服務櫃台的線上版。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 溫和、耐心、像櫃台阿姨講話；字大、句短、不出現公文腔
+   IDEA: 區公所服務櫃台 —— 一個窗口、一張號碼牌、一位會把公文講成白話的承辦人
+   PICTURE: 對話窗本身就是主角；開場是六個大分類磚，像櫃台上方的業務看板
+   COLOUR and TYPE: 公所藍為主、米白底、磚橘只給「看更詳細」；Noto Sans TC，基本字級 20px 起跳
+   LAYOUT: 單欄置中、最寬 860px；頂部電話常駐，底部輸入列常駐，手機也一樣 */
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ee,#12161c);--card:light-dark(#ffffff,#1b2129);--ink:light-dark(#1a1e23,#eef1f5);--mute:light-dark(#4f5862,#aab4bf);--line:light-dark(#d9d3c7,#323b46);--blue:light-dark(#0c4a85,#8cc0f2);--blue-bg:light-dark(#e4eef9,#18283a);--acc:light-dark(#b24c08,#ffab6b);--acc-ink:light-dark(#ffffff,#1a1208);--warn:light-dark(#fff4d6,#3a2f12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html{font-size:20px}html.xl{font-size:24px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:500;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:.6rem max(4vw,14px)}
+:root[data-theme=dark] .top,.top{background:light-dark(#0c4a85,#0d2b4a)}
+.top .in{max-width:860px;margin:auto;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between}
+.top h1{margin:0;font-size:1.25rem;line-height:1.2;font-weight:900}
+.top h1 small{display:block;font-size:.7rem;font-weight:500;opacity:.85}
+.tel{display:flex;align-items:center;gap:.5rem;font-size:.8rem;line-height:1.3}
+.tel b{font-size:1.05rem;white-space:nowrap;letter-spacing:.02em}
+.tel a{color:#fff}
+.sz{display:flex;border:2px solid #fff6;border-radius:12px;overflow:hidden}
+.sz button{background:none;border:0;color:#fff;padding:.25rem .7rem;min-height:44px;font-weight:700}
+.sz button[aria-pressed=true]{background:#fff;color:#0c4a85}
+</style>
+<header class="top"><div class="in">
+  <h1>社會課 服務小幫手<small>臺北市信義區公所</small></h1>
+  <div class="tel"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <div>想直接問人：<br><b><a id="telA" href="tel:0227239777">02-2723-9777</a></b> <span id="hours"></span></div></div>
+  <div class="sz" role="group" aria-label="字的大小"><button id="szN" aria-pressed="true">字大</button><button id="szX" aria-pressed="false">字特大</button></div>
+</div></header>
+
+<style>
+main{max-width:860px;margin:auto;padding:1rem max(4vw,14px) 9rem}
+.msg{display:flex;gap:.6rem;margin:0 0 1.1rem;align-items:flex-start}
+.msg.me{justify-content:flex-end}
+.av{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.bub{background:var(--card);border:2px solid var(--line);border-radius:4px 18px 18px 18px;padding:.8rem 1rem;max-width:100%;flex:1}
+.me .bub{flex:0 1 auto;background:var(--blue-bg);border-color:transparent;border-radius:18px 4px 18px 18px;font-weight:700}
+.short{margin:0;font-size:1.1rem;line-height:1.7;white-space:pre-line}
+.note{font-size:.8rem;color:var(--mute);margin:.5rem 0 0}
+.warn{background:var(--warn);border-radius:10px;padding:.5rem .7rem;font-size:.85rem;margin:.6rem 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.btn{min-height:48px;border-radius:12px;padding:.35rem 1rem;border:2px solid var(--blue);background:none;color:var(--blue);font-weight:700;display:inline-flex;align-items:center;gap:.4rem}
+.btn.more{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn svg{flex:none}
+.det{margin-top:.9rem;border-top:2px dashed var(--line);padding-top:.7rem}
+.det h3{font-size:.95rem;margin:.6rem 0 .3rem;color:var(--blue)}
+.det ul{margin:0;padding-left:1.3em}.det li{margin:.25rem 0}
+.src{font-size:.8rem;color:var(--mute)}.src a{color:var(--blue);overflow-wrap:anywhere}
+.raw{font-size:.8rem;white-space:pre-line;background:var(--bg);border-radius:10px;padding:.6rem .8rem;margin:.4rem 0;overflow-wrap:anywhere}
+details>summary{cursor:pointer;color:var(--blue);font-weight:700;font-size:.85rem;min-height:44px;display:flex;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.chip{min-height:48px;text-align:left;border-radius:14px;border:2px solid var(--line);background:var(--card);padding:.4rem .9rem;font-weight:700;line-height:1.35}
+.chip:hover{border-color:var(--blue)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.6rem;margin-top:.8rem}
+.tile{display:flex;align-items:center;gap:.7rem;min-height:4.2rem;padding:.6rem .8rem;border-radius:16px;border:2px solid var(--line);background:var(--card);font-weight:900;font-size:1.02rem;text-align:left;line-height:1.3}
+.tile:hover{border-color:var(--blue);background:var(--blue-bg)}
+.tile svg{flex:none;width:2.4rem;height:2.4rem}
+.dots span{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:var(--blue);margin-right:.3rem;animation:b 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,80%,100%{opacity:.25}40%{opacity:1}}
+</style>
+<main id="log" aria-live="polite"></main>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--line);padding:.6rem max(4vw,14px) calc(.6rem + env(safe-area-inset-bottom))}
+.bar form{max-width:860px;margin:auto;display:flex;gap:.5rem;align-items:flex-end}
+.bar textarea{flex:1;resize:none;min-height:3rem;max-height:7rem;border:2px solid var(--blue);border-radius:14px;padding:.55rem .8rem;font-size:1rem;background:var(--bg)}
+.ib{flex:none;width:3.1rem;height:3.1rem;border-radius:14px;border:2px solid var(--blue);background:none;display:grid;place-items:center;color:var(--blue)}
+.ib.go{background:var(--blue);color:#fff;width:auto;padding:0 1rem;font-weight:900}
+.ib.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.home{max-width:860px;margin:0 auto .4rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.home button{border:0;background:none;color:var(--blue);font-weight:700;text-decoration:underline;min-height:40px;padding:0 .2rem;font-size:.85rem}
+</style>
+<div class="bar">
+  <div class="home"><button id="homeB" type="button">看全部分類</button><span class="note" id="modeNote" style="margin:0;align-self:center"></span></div>
+  <form id="f">
+    <label for="q" style="position:absolute;left:-9999px">請輸入您的問題</label>
+    <textarea id="q" rows="1" placeholder="在這裡打字問問題，例如：敬老卡怎麼換？"></textarea>
+    <button class="ib" id="mic" type="button" hidden aria-label="用說的"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></button>
+    <button class="ib go" type="submit">送出</button>
+  </form>
+</div>
+
+<script>
+{
+const ICON={
+money:'<svg viewBox="0 0 40 40"><rect x="4" y="12" width="32" height="20" rx="4" fill="#0c4a85"/><circle cx="20" cy="22" r="5" fill="#ffd27a"/><rect x="8" y="8" width="24" height="5" rx="2" fill="#5d93c9"/></svg>',
+elder:'<svg viewBox="0 0 40 40"><circle cx="17" cy="9" r="5" fill="#0c4a85"/><path d="M11 36l3-14-3 6h-3l5-12h8l3 8 4 2-1 3-5-3-2-4-2 8 2 6z" fill="#0c4a85"/><path d="M30 20v16" stroke="#b24c08" stroke-width="2.5" stroke-linecap="round"/></svg>',
+disab:'<svg viewBox="0 0 40 40"><circle cx="16" cy="7" r="4" fill="#0c4a85"/><path d="M14 12h4v8h8l4 9-3 1-3-6h-10z" fill="#0c4a85"/><circle cx="16" cy="27" r="8" fill="none" stroke="#b24c08" stroke-width="3"/></svg>',
+health:'<svg viewBox="0 0 40 40"><rect x="4" y="9" width="32" height="22" rx="4" fill="#0c4a85"/><path d="M17 14h6v5h5v6h-5v5h-6v-5h-5v-6h5z" fill="#fff"/></svg>',
+comm:'<svg viewBox="0 0 40 40"><path d="M3 20l10-9 10 9v14H3z" fill="#0c4a85"/><path d="M19 18l9-8 9 8v16H19z" fill="#5d93c9"/><rect x="9" y="25" width="6" height="9" fill="#ffd27a"/><rect x="25" y="25" width="6" height="9" fill="#ffd27a"/></svg>',
+contact:'<svg viewBox="0 0 40 40"><rect x="6" y="5" width="28" height="30" rx="5" fill="#0c4a85"/><path d="M14 15.5a11 11 0 0 0 5 5l1.6-1.6 3.4 1.2v3.4a1 1 0 0 1-1 1A13 13 0 0 1 10 12a1 1 0 0 1 1-1h3.4l1.2 3.4z" fill="#fff"/></svg>'};
+const BOT='<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4" fill="#fff"/><path d="M4 21c1-4.5 4-6.5 8-6.5s7 2 8 6.5z" fill="#fff"/></svg>';
+const SPK='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
+const DOWN='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 10l5 5 5-5z"/></svg>';
+
+const $=id=>document.getElementById(id);
+const log=$('log'),qi=$('q');
+let KB=null,sample=null,tts=null,mic=null,busy=false,history=[];
+/* 部署在 Vercel 時用同網站的 /api/chat；若前端放 GitHub Pages、後端另外架，改成完整網址 */
+const API_URL=window.XY_API_URL||'api/chat';
+let useApi=!(window.claude&&window.claude.use);
+async function apiCall(q,ids,why){
+  let r;try{r=await fetch(API_URL,{method:'POST',headers:{'content-type':'application/json'},
+    body:JSON.stringify({q,ids,why,history:history.slice(-2).map(t=>({q:t.q,a:t.a}))})})}catch(e){throw{code:'api_down'}}
+  if(r.status===429)throw{code:'rate_limited'};
+  if([404,405,503].includes(r.status))throw{code:'api_down',status:r.status};
+  if(!r.ok)throw{code:'error',status:r.status};
+  return r.json()}
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+
+/* ---------- 字級 ---------- */
+const setSz=x=>{document.documentElement.classList.toggle('xl',x);$('szN').setAttribute('aria-pressed',!x);$('szX').setAttribute('aria-pressed',x);try{localStorage.setItem('xysz',x?'1':'0')}catch(e){}};
+$('szN').onclick=()=>setSz(false);$('szX').onclick=()=>setSz(true);
+try{if(localStorage.getItem('xysz')==='1')setSz(true)}catch(e){}
+
+/* ---------- 檢索 ---------- */
+const SYN=[[/長輩|老人家|阿公|阿嬤|阿伯|爺爺|奶奶|銀髮|年紀大|老年|退休/,'老人 敬老'],[/殘障|身障|手冊|障礙/,'身心障礙'],[/沒錢|窮|經濟|生活困難|過不下去|付不出/,'低收入 中低收入 急難 救助'],
+[/過世|往生|喪葬|死亡|葬/,'喪葬 急難救助'],[/失業|沒工作|找工作|被裁員/,'失業 急難紓困 以工代賑'],[/房租|租屋|租房/,'租金補貼'],[/修房子|漏水|房子壞|修繕/,'修繕住屋'],
+[/停車/,'停車位識別證'],[/年金/,'國民年金'],[/悠遊卡|敬老卡|愛心卡|搭車|坐車|點數/,'敬老卡 愛心卡 悠遊卡'],[/電話|分機|地址|在哪|幾點|上班|時間|怎麼去|找誰/,'總機 分機 地址 上班時間'],
+[/社區|協會|據點|共餐|活動/,'社區發展協會 社區照顧關懷據點'],[/出國/,'出國 停保'],[/健保卡/,'健保卡 補換發'],[/不見|遺失|掉了|弄丟|壞掉/,'遺失 補發 換發'],[/重陽|禮金|紅包/,'重陽敬老禮金']];
+const norm=s=>s.toLowerCase().replace(/[\s，。、？！?!：:；;（）()「」『』／/・\-—~～.,]/g,'');
+const grams=s=>{s=norm(s);const g=new Set();for(let i=0;i<s.length-1;i++)g.add(s.slice(i,i+2));if(s.length===1)g.add(s);return[...g]};
+let CH=[],DF={};
+function index(){
+  for(const d of KB.docs)for(const c of d.chunks){const h=norm(c.text+c.sec);CH.push({d,c,h,n:norm(d.name)})}
+  for(const x of CH){const seen=new Set(grams(x.n+x.h));for(const g of seen)DF[g]=(DF[g]||0)+1}
+}
+function retrieve(q,force){
+  let qq=q;for(const[re,add]of SYN)if(re.test(q))qq+=' '+add;
+  const gs=grams(qq),N=CH.length,doc={};
+  for(const x of CH){let s=0,sn=0;for(const g of gs){const w=Math.log(1+N/(DF[g]||N));if(x.h.includes(g))s+=w;if(x.n.includes(g))sn+=w}
+    const r=doc[x.d.id]||(doc[x.d.id]={d:x.d,max:0,sum:0,name:0,ch:[]});r.max=Math.max(r.max,s);r.sum+=s;r.name=sn;r.ch.push([s,x.c])}
+  const rank=Object.values(doc).map(r=>(r.sc=r.max+.25*r.sum+1.5*r.name,r)).sort((a,b)=>b.sc-a.sc);
+  const top=rank[0],pick=[];
+  if(force&&doc[force])pick.push(doc[force]);
+  for(const r of rank){if(pick.length>=3)break;if(pick.includes(r))continue;if(r.sc>=top.sc*.5&&r.sc>2)pick.push(r)}
+  return{pick,top:top?top.sc:0}
+}
+function buildCtx(pick){
+  const docs=pick.map(r=>r.d),ids=docs.map(d=>d.id);
+  const extra=[KB.docs.find(d=>d.id==='OFF'),KB.docs.find(d=>d.id==='EXT')];
+  const ref=KB.docs.find(d=>d.id==='REF');
+  const refCh=ref.chunks.filter(c=>!c.rel||ids.some(i=>c.rel.includes(i)));
+  const blocks=[],map={};
+  const add=(d,c)=>{map[c.id]={d,c};blocks.push(`[${c.id}]（${d.name}｜${c.sec}${d.updated?'｜資料更新 '+d.updated:''}${d.status?'｜'+d.status:''}）\n${c.text}`)};
+  for(const d of docs)if(d.id!=='REF')for(const c of d.chunks)add(d,c);
+  for(const d of extra)if(!ids.includes(d.id))for(const c of d.chunks)add(d,c);
+  for(const c of (ids.includes('REF')?ref.chunks:refCh))add(ref,c);
+  return{text:blocks.join('\n\n'),map}
+}
+
+/* ---------- 給 AI 的指示 ---------- */
+function prompt(q,ctx){
+  const h=history.slice(-2).map(t=>`民眾：${t.q}\n小幫手：${t.a}`).join('\n');
+  return `你是「臺北市信義區公所社會課」網站上的服務小幫手。來問問題的大多是長輩，請用很白話、很短的句子回答。
+
+【最重要的規定】
+1. 只能根據下面【資料】裡寫的內容回答。資料沒寫的事，一律說查不到，絕對不可以猜，也不可以用你自己知道的知識補充。
+2. 金額、日期、年度、電話、分機、條件、文件名稱，要照資料抄，不可以換算、四捨五入或自己加。
+3. 把公文用語換成日常說法，例如「應備文件」說成「要帶的東西」、「戶籍所在地」說成「戶口登記的地方」。不要用法條編號當開頭。
+4. 資料裡寫「待確認」「頁面未載明」「已失效」「未取得」的部分，要提醒民眾「這部分請先打電話問清楚」。
+5. 問題跟社會課業務無關，或【資料】裡找不到答案時：found 填 false，short 說「這個問題我這裡查不到」，並請民眾打總機 02-2723-9777。
+6. 如果有【先前對話】，只用來理解「那個」「它」指的是什麼，不能當作資料來源。
+
+【回答格式】只輸出一個 JSON 物件，不要有其他文字：
+{"found":true或false,
+ "short":"簡單回答：2～3 句、80 字以內，第一句就直接回答問題",
+ "detail":["更詳細的說明，3～8 條，每條一句、40 字以內，依『誰可以申請／可以拿到什麼／要帶什麼／去哪裡辦／要注意什麼』順序，資料沒有的項目就不要寫"],
+ "contact":"建議民眾打哪支電話或分機，照抄資料，例如：總機 02-2723-9777 轉分機 401",
+ "sources":["你用到的資料段落編號，例如 SA-01-04，至少一個"],
+ "followups":["2～3 個民眾接著可能想問、而且【資料】裡有答案的問題，每個 15 字以內"]}
+
+${h?'【先前對話】\n'+h+'\n\n':''}【資料】
+${ctx}
+
+【民眾的問題】
+${q}`}
+
+/* ---------- 檢查：回答裡的數字都要在資料裡出現 ---------- */
+function check(a,ctx,map){
+  if(!a||typeof a.short!=='string')return'格式不對';
+  a.detail=Array.isArray(a.detail)?a.detail.filter(x=>typeof x==='string'):[];
+  a.followups=Array.isArray(a.followups)?a.followups.filter(x=>typeof x==='string').slice(0,3):[];
+  a.sources=(Array.isArray(a.sources)?a.sources:[]).filter(id=>map[id]);
+  if(a.found!==false&&!a.sources.length)return'沒有標出處';
+  const all=[a.short,...a.detail,a.contact||''].join(' ');
+  const base=ctx.replace(/[,，\s]/g,'');
+  for(const n of all.match(/\d[\d,，]*(\.\d+)?/g)||[]){const k=n.replace(/[,，]/g,'');if(!base.includes(k))return'數字 '+n+' 在資料裡找不到'}
+  return''
+}
+
+/* ---------- 畫面 ---------- */
+function botWrap(){const m=el('div','msg');const av=el('div','av');av.innerHTML=BOT;const b=el('div','bub');m.append(av,b);log.append(m);return b}
+function scroll(n){n.scrollIntoView({behavior:'smooth',block:'start'})}
+function say(t){const m=el('div','msg me');m.append(el('div','bub',t));log.append(m);scroll(m)}
+function speakBtn(getText){if(!tts)return null;const b=el('button','btn');b.type='button';b.innerHTML=SPK;b.append('唸給我聽');
+  b.onclick=()=>{tts.speak(getText(),{rate:.85}).catch(()=>{})};return b}
+
+function welcome(){
+  const b=botWrap();
+  b.append(el('p','short','您好！我是社會課小幫手。\n請直接在下面打字問我，或是先點一個分類看看。'));
+  const t=el('div','tiles');
+  for(const c of KB.cats){const x=el('button','tile');x.type='button';x.innerHTML=ICON[c.key];x.append(c.name);x.onclick=()=>showCat(c);t.append(x)}
+  b.append(t,el('p','note','回答內容只會根據公所整理的資料，查不到的會老實說查不到。'));
+  return b
+}
+function showCat(c){
+  say(c.name);const b=botWrap();
+  b.append(el('p','short','「'+c.name+'」大家常問這些，點一下就可以：'));
+  const ch=el('div','chips');
+  for(const f of KB.faqs.filter(f=>f.cat===c.key)){const x=el('button','chip',f.q);x.type='button';x.onclick=()=>ask(f.q,f.doc);ch.append(x)}
+  b.append(ch);
+  const docs=KB.docs.filter(d=>d.cat===c.key);
+  if(docs.length){b.append(el('p','note','也可以點下面的項目：'));const c2=el('div','chips');
+    for(const d of docs){const x=el('button','chip',d.name);x.type='button';x.onclick=()=>ask('請用簡單的話告訴我「'+d.name+'」',d.id);c2.append(x)}b.append(c2)}
+  scroll(b.parentNode)
+}
+
+function render(b,a,map,raw){
+  b.textContent='';
+  b.append(el('p','short',a.short));
+  if(raw)b.append(el('p','warn',raw));
+  const acts=el('div','acts'),det=el('div','det');det.hidden=true;
+  const more=el('button','btn more');more.type='button';more.innerHTML=DOWN;more.append('看更詳細的說明');
+  more.onclick=()=>{det.hidden=!det.hidden;more.lastChild.textContent=det.hidden?'看更詳細的說明':'收起來';if(!det.hidden)scroll(det)};
+  acts.append(more);const sp=speakBtn(()=>a.short);if(sp)acts.append(sp);b.append(acts);
+  if(a.detail.length){det.append(el('h3',null,'詳細說明'));const ul=el('ul');for(const x of a.detail)ul.append(el('li',null,x));det.append(ul);
+    const sp2=speakBtn(()=>a.detail.join('。'));if(sp2){sp2.lastChild.textContent='唸詳細說明';det.append(sp2)}}
+  det.append(el('h3',null,'想問承辦人'));det.append(el('p',null,a.contact||'總機 02-2723-9777'));
+  const used=[...new Set(a.sources.map(id=>map[id].d))];
+  if(used.length){det.append(el('h3',null,'資料來源'));
+    for(const d of used){const p=el('p','src');p.append(d.name+(d.updated?'（資料更新：'+d.updated+'）':''));
+      for(const u of d.src)if(/^https:\/\//.test(u)){p.append(el('br'));const l=el('a',null,u.length>60?u.slice(0,60)+'…':u);l.href=u;l.target='_blank';l.rel='noopener';p.append(l)}det.append(p)}
+    const dd=el('details');dd.append(el('summary',null,'看公所資料原文（'+a.sources.length+' 段）'));
+    for(const id of a.sources){const x=map[id];dd.append(el('div','raw','['+id+'] '+x.c.sec+'\n'+x.c.text))}det.append(dd)}
+  det.append(el('p','note','以上整理自社會局、區公所公開資料（擷取日 '+KB.retrieved+'，內容待公所審核）。實際規定以公所公告為準。'));
+  b.append(det);
+  if(a.followups.length){b.append(el('p','note','您可能還想問：'));const ch=el('div','chips');
+    for(const f of a.followups){const x=el('button','chip',f);x.type='button';x.onclick=()=>ask(f);ch.append(x)}b.append(ch)}
+}
+
+/* 沒有 AI 或 AI 檢查不過時：直接給原文 */
+function rawAnswer(q,pick,map,why){
+  const r=pick[0];
+  if(!r)return{found:false,short:'這個問題我這裡查不到。請打總機 02-2723-9777，請承辦人幫您。',detail:[],contact:'總機 02-2723-9777',sources:[],followups:[]};
+  const best=r.ch.slice().sort((x,y)=>y[0]-x[0]).slice(0,3).map(x=>x[1]);
+  const faq=KB.faqs.find(f=>f.q===q);
+  return{found:true,short:faq?faq.a:'跟「'+r.d.name+'」有關的公所資料如下，請按「看更詳細的說明」。',
+    detail:(faq?[]:best.map(c=>c.sec+'：'+c.text.replace(/\n/g,'；'))),contact:'總機 02-2723-9777',
+    sources:(faq?r.d.chunks.filter(c=>c.sec===faq.sec):best).map(c=>c.id).filter(id=>map[id]),followups:[],_why:why}
+}
+
+const DANGER=/想死|自殺|不想活|活不下去|輕生|家暴|被打|被虐|性侵/;
+async function ask(q,force){
+  q=q.trim();if(!q||busy)return;busy=true;say(q);qi.value='';fit();
+  if(DANGER.test(q)){const b=botWrap();b.append(el('p','short','您現在安全嗎？如果有立即危險，請馬上打 110（警察）或 119（救護）。'),
+    el('p','warn','需要保護可以打 113 保護專線；心裡很難受、想找人說說話，可以打 1925 安心專線，24 小時都有人接。'));scroll(b.parentNode)}
+  const b=botWrap();b.innerHTML='<p class="short">正在幫您查資料，請稍等… <span class="dots"><span></span><span></span><span></span></span></p>';scroll(b.parentNode);
+  let rq=q;const last=history[history.length-1];
+  if(last&&(q.length<10||/那|這個|它|剛剛|上面/.test(q)))rq=q+' '+last.q;
+  const{pick}=retrieve(rq,force||(last&&q.length<10?last.doc:null));
+  const{text,map}=buildCtx(pick);
+  let a=null,why='';
+  if(sample||useApi){
+    for(let i=0;i<2&&!a;i++){
+      try{let r=sample?await sample.json(prompt(q,text)+(why?'\n\n（上一次的回答被退回，原因：'+why+'。請只照【資料】回答。）':''),{modelTier:'default'})
+                     :await apiCall(q,Object.keys(map),why);
+        if(typeof r==='string')r=JSON.parse(r.replace(/^[^{]*/,'').replace(/[^}]*$/,''));
+        why=check(r,text,map);if(!why)a=r}
+      catch(e){if(e&&e.code==='not_granted'){sample=null;mode()}if(e&&e.code==='api_down'){useApi=false;mode()}why=e&&e.code==='rate_limited'?'rate':'error';if(why==='rate'||!(sample||useApi))break}
+    }
+  }
+  if(!a){a=rawAnswer(q,pick,map,why);
+    render(b,a,map,(sample||useApi)?(why==='rate'?'現在問的人比較多，以下先直接給您公所的原始資料，請稍後再問一次。':'這題我直接把公所的原始資料給您看，避免說錯。'):'目前沒有連上 AI，以下是公所的原始資料。')}
+  else render(b,a,map,'');
+  history.push({q,a:a.short,doc:pick[0]?pick[0].d.id:null});
+  busy=false;scroll(b.parentNode)
+}
+
+function mode(){$('modeNote').textContent=(sample||useApi)?'':'（目前直接顯示原始資料，未經 AI 改寫）'}
+function fit(){qi.style.height='auto';qi.style.height=Math.min(qi.scrollHeight,200)+'px'}
+qi.addEventListener('input',fit);
+qi.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(qi.value)}});
+$('f').addEventListener('submit',e=>{e.preventDefault();ask(qi.value)});
+$('homeB').onclick=()=>scroll(welcome().parentNode);
+
+/* ---------- 啟動 ---------- */
+log.append(el('p','note','資料載入中…'));
+fetch('kb.json').then(r=>r.json()).then(k=>{
+  KB=k;index();log.textContent='';
+  const off=KB.docs.find(d=>d.id==='OFF').chunks[0].text;const m=off.match(/上班時間：(.+)/);if(m)$('hours').textContent='（'+m[1]+'）';
+  welcome();mode()
+}).catch(()=>{log.textContent='';log.append(el('p','short','資料載入失敗，請重新整理頁面，或打總機 02-2723-9777。'))});
+
+if(window.claude&&claude.use){
+  claude.use('sample').then(s=>{sample=s;if(!s)useApi=true;if(KB)mode()}).catch(()=>{});
+  claude.use('tts').then(t=>{tts=t}).catch(()=>{});
+  claude.use('dictation').then(d=>{if(!d)return;mic=d;const btn=$('mic');btn.hidden=false;let on=false,base='';
+    d.onFinal(({text})=>{base+=text;qi.value=base;fit()});d.onPartial(({text})=>{qi.value=base+text;fit()});
+    d.onState(({state})=>{on=state==='listening';btn.classList.toggle('on',on);btn.setAttribute('aria-label',on?'停止說話':'用說的')});
+    btn.onclick=()=>{if(on){d.stop().catch(()=>{});return}base=qi.value;d.start().catch(e=>{if(e&&e.code==='not_granted')btn.hidden=true})}}).catch(()=>{});
+}
+mode();
+}
+</script>
+</body>
+</html>

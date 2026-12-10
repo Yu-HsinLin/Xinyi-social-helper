@@ -1,0 +1,1803 @@
+{
+  "meta": {
+    "title": "信義區公所社會課 AI 行政助理 知識庫（初版擷取）",
+    "retrieved": "2026-12-10",
+    "office": {
+      "名稱": "臺北市信義區公所 社會課",
+      "地址": "110038 臺北市信義區福德街86號9樓/10樓",
+      "總機": "02-2723-9777",
+      "傳真": "02-2723-9747",
+      "上班時間": "週一至週五 08:30–17:30",
+      "來源": "https://xydo.gov.taipei/"
+    },
+    "schema_note": "對應企劃書 DR-02（文件屬性）、DR-03（段落切分）；status 一律為草稿，須依 BR 經核定後發布"
+  },
+  "extensions": [
+    {
+      "業務": "社會課長",
+      "分機": "400"
+    },
+    {
+      "業務": "敬老卡、愛心卡（悠遊卡）",
+      "分機": "401"
+    },
+    {
+      "業務": "社區照顧關懷據點",
+      "分機": "402、404、405、407"
+    },
+    {
+      "業務": "身心障礙證明、公益彩券",
+      "分機": "403"
+    },
+    {
+      "業務": "全民健保（第五、六類）、里鄰長健保、重陽禮金",
+      "分機": "404"
+    },
+    {
+      "業務": "社區發展協會、健保",
+      "分機": "405"
+    },
+    {
+      "業務": "全民健保",
+      "分機": "406"
+    },
+    {
+      "業務": "綜合業務、以工代賑（代賑工）、救濟物資",
+      "分機": "407"
+    },
+    {
+      "業務": "低收入戶、中低收入戶、中低老人生活津貼、身心障礙生活補助、急難紓困、福保（依里別分工）",
+      "分機": "408–415（原表無法逐項對應分機，請以公所最新分機表為準）"
+    },
+    {
+      "業務": "育兒津貼",
+      "分機": "416、418"
+    },
+    {
+      "業務": "國民年金",
+      "分機": "417"
+    }
+  ],
+  "extensions_source": "https://xydo.gov.taipei/ct.asp?xItem=20629&CtNode=3578&mp=124091（信義區公所各課室分機 PDF）",
+  "documents": [
+    {
+      "doc_id": "SA-01",
+      "name": "低收入戶資格申請（含生活扶助、年節慰問金）",
+      "business_category": "社會救助",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-04-09（應備文件分頁 114-07-30）",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=E6D700BD37E78592",
+        "https://dosw.gov.taipei/cp.aspx?n=E6D700BD37E78592&s=D0252AF63880087A"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-01-01",
+          "section": "受理單位",
+          "content": "戶籍所在地區公所社會課受理初審，里幹事訪視；初審不符者送社會局複核（社會局作業規定）。信義區公所分機 408–415（依里別分工）。"
+        },
+        {
+          "chunk_id": "SA-01-02",
+          "section": "申請資格",
+          "content": "設籍並實際居住臺北市，最近一年居住國內超過183日\n家庭總收入平均每人每月 ≤ 最低生活費（115年度 20,744 元）\n全家人口動產（存款、股票、投資）平均每人 ≤ 15 萬元\n全家人口土地及房屋價值 ≤ 837 萬元\n全家人口範圍依社會救助法第5條"
+        },
+        {
+          "chunk_id": "SA-01-03",
+          "section": "補助內容",
+          "content": "依家戶核列低收入戶類別提供生活扶助；另發年節慰問金\n依社會救助法或其他法令每人每月領取政府救助金額，最高 29,500 元\n同一人兼具老人、身障雙重身分者擇優領取\n其他連帶福利：健保費全額補助（第五類）、國民年金保費全額由市府負擔、以工代賑資格等"
+        },
+        {
+          "chunk_id": "SA-01-04",
+          "section": "應備文件",
+          "content": "申請表 1 份\n申請人國民身分證正本（查驗後歸還）\n新式戶口名簿（含詳細記事）影本（機關可查詢者免附）\n戶內無戶籍國民、外籍人士或大陸地區人民之身分證明文書\n納稅義務人事後剔除扶養人口並補繳綜所稅者：國稅局更正後核定通知書\n租賃契約影本或借住證明正本\n申請人市庫指定行庫或郵局存摺封面影本\n其他（視情況）：服役/服刑/離婚/保護令/學生證等人口資料；薪資、離職退休、失業給付、房地交易、存摺對帳單等收入財產資料；一個月內診斷證明書、身心障礙證明影本；代申請人身分證明"
+        },
+        {
+          "chunk_id": "SA-01-05",
+          "section": "申辦流程",
+          "content": "戶籍地區公所社會課收件 → 里幹事訪視調查 → 區公所建檔初審 → 社會局核定／複核 → 書面通知\n社會救助法第10條：主管機關應自受理日起5日內派員調查後核定，必要時得委由區公所為之；核准者溯自備齊文件當月生效\n處理天數：頁面未載明"
+        },
+        {
+          "chunk_id": "SA-01-06",
+          "section": "法規依據",
+          "content": "社會救助法 第4條（低收入戶定義、文件與程序由直轄市定之）、第5條（全家人口範圍）、第5-1條（收入計算）、第10條（生活扶助、5日內調查）、第13條（年度調查）\n社會救助法施行細則 第2條（最低生活費應於前一年9月30日前公告）\n臺北市低收入戶相關作業規定（臺北市法規系統未能讀取，待補）"
+        },
+        {
+          "chunk_id": "SA-01-07",
+          "section": "表單下載",
+          "content": "115年度臺北市低收入戶與中低收入戶標準、低收入戶家庭生活扶助標準表（公告 PDF）：https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTY0OTUvMTE1NjYwLzNkYTI0NjgyLWM5MDMtNDQ1OS1hYTNjLThiYmE4YWJhZjk4OC5wZGY%3d&n=MTE15bm05bqm6Ie65YyX5biC5L2O5pS25YWl5oi26IiH5Lit5L2O5pS25YWl5oi25qiZ5rqW44CB5L2O5pS25YWl5oi25a625bqt55Sf5rS75om25Yqp5qiZ5rqW6KGoX%2bWFrOWRii5wZGY%3d&icon=..pdf\n臺北市社會扶助申請表：台北服務通（原連結 AI041 已失效，HTTP 404）"
+        },
+        {
+          "chunk_id": "SA-01-08",
+          "section": "注意事項",
+          "content": "⚠ 本頁數字為115年度；116年度標準依施行細則應已於115/9/30前公告，知識庫上線前須更新\n洽詢：1999（外縣市 02-2720-8889）轉社會局社會救助科 1609"
+        }
+      ]
+    },
+    {
+      "doc_id": "SA-02",
+      "name": "中低收入戶資格申請",
+      "business_category": "社會救助",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "114-12-31（應備文件分頁 114-07-30）",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=B75CE261826F1C11",
+        "https://dosw.gov.taipei/cp.aspx?n=B75CE261826F1C11&s=C02CD0EEB028B8CD"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-02-01",
+          "section": "受理單位",
+          "content": "戶籍所在地區公所社會課（信義區分機 408–415）"
+        },
+        {
+          "chunk_id": "SA-02-02",
+          "section": "申請資格",
+          "content": "設籍並實際居住臺北市，最近一年居住國內超過183日\n家庭總收入平均每人每月 ≤ 29,635 元（115年度，即最低生活費1.5倍）\n全家人口動產平均每人 ≤ 16 萬元\n全家人口土地及房屋價值 ≤ 992 萬元"
+        },
+        {
+          "chunk_id": "SA-02-03",
+          "section": "補助內容",
+          "content": "家庭成員就讀國內公立或立案私立高級中等以上學校者，學雜費減免 60%\n全民健保應自付保費補助 50%（18歲以下兒少全額；70歲以上由中央全額）\n國民年金保費自付 30%（市府負擔 70%）"
+        },
+        {
+          "chunk_id": "SA-02-04",
+          "section": "應備文件",
+          "content": "同低收入戶（SA-01）：申請表、身分證正本、新式戶口名簿影本、無戶籍人口身分文書、更正核定通知書、租賃或借住證明、存摺封面影本，及人口／收入財產／身障醫療等其他證明。"
+        },
+        {
+          "chunk_id": "SA-02-05",
+          "section": "申辦流程",
+          "content": "區公所收件 → 里幹事訪視 → 初審 → 社會局核定\n處理天數：頁面未載明"
+        },
+        {
+          "chunk_id": "SA-02-06",
+          "section": "法規依據",
+          "content": "社會救助法 第4-1條（中低收入戶定義）、第5條、第19條（健保自付保費補助1/2）"
+        },
+        {
+          "chunk_id": "SA-02-07",
+          "section": "表單下載",
+          "content": "臺北市社會扶助申請表（台北服務通 AI040 連結已失效）"
+        },
+        {
+          "chunk_id": "SA-02-08",
+          "section": "注意事項",
+          "content": "⚠ 116年度標準待更新"
+        }
+      ]
+    },
+    {
+      "doc_id": "SA-03",
+      "name": "低收入戶／中低收入戶證明書",
+      "business_category": "社會救助",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "114-12-23",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=DCFF009DA428E8C0"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-03-01",
+          "section": "受理單位",
+          "content": "戶籍所在地區公所社會課，或社會局社會救助科（擇一）"
+        },
+        {
+          "chunk_id": "SA-03-02",
+          "section": "申請方式",
+          "content": "紙本：本人攜國民身分證正本親自申請\n代辦：受託人身分證正本、申請人簽名之委託書、申請人身分證明文件影本\n電子證明：完成台北通金質會員 → 約1天後台資料上傳 → 台北通 APP「福利身分」→「申請/查看證明」→「我的證書」下載 PDF"
+        },
+        {
+          "chunk_id": "SA-03-03",
+          "section": "處理期限",
+          "content": "頁面未載明"
+        }
+      ]
+    },
+    {
+      "doc_id": "SA-04",
+      "name": "急難救助（臺北市）",
+      "business_category": "社會救助",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-11-09",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=0BF751F1B9F07AA1",
+        "https://dosw.gov.taipei/cp.aspx?n=0BF751F1B9F07AA1&s=8548895E1D6460E1"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-04-01",
+          "section": "受理單位",
+          "content": "戶籍所在地區公所，或社會局所屬各社會福利服務中心。車資救助受理窗口為中正、萬華、松山、南港區公所（信義區不受理車資救助）"
+        },
+        {
+          "chunk_id": "SA-04-02",
+          "section": "申請資格",
+          "content": "設籍臺北市，且有下列情形之一：\n1. 戶內人口死亡無力殮葬（非低收入戶）\n2. 戶內人口遭意外傷害或罹患重病致生活陷困\n3. 負家庭主要生計者失業、失蹤、服兵役、入獄等無法工作\n4. 財產或存款帳戶遭強制執行等未能運用\n5. 已申請福利或保險給付尚未核准期間\n6. 遭遇重大變故，經訪視評估確有救助需要\n非設籍市民流落本市缺車資返鄉或遭天災，得酌予救助"
+        },
+        {
+          "chunk_id": "SA-04-03",
+          "section": "補助內容",
+          "content": "喪葬救助：最高 30,000 元\n傷病救助：最高 6,000 元；重傷病得視自付醫療費加計，特殊情況最高 20,000 元\n生活救助：視戶內人口最高 6,000 元；特殊情況最高 20,000 元\n車資救助：單程莒光號以下火車票或國光客運換票證1張；往台中、花蓮以南加發一餐\n傷病／生活救助每2個月申請一次；車資每半年一次；事由須為最近3個月內發生，每次擇一項"
+        },
+        {
+          "chunk_id": "SA-04-04",
+          "section": "應備文件",
+          "content": "申請書 1 份\n申請人身分證或戶籍資料影本\n傷病：醫療院所診斷證明書及醫療費用收據（以正本為原則）\n喪葬：死亡證明文件及治喪費用單據\n失業：公立就業輔導機構開立之輔導就業證明\n其他有關證明文件"
+        },
+        {
+          "chunk_id": "SA-04-05",
+          "section": "申辦流程",
+          "content": "社會救助法施行細則第12條：備齊表件向戶籍所在地區公所提出，轉主管機關；遇急迫情形得先行辦理再補送表件。處理天數：頁面未載明"
+        },
+        {
+          "chunk_id": "SA-04-06",
+          "section": "法規依據",
+          "content": "社會救助法 第21條（急難救助情形）\n社會救助法施行細則 第12條（向區公所提出）\n臺北市急難救助金核發作業要點暨給付標準表（FL002892，110/12/29修正，111/1/1生效）"
+        },
+        {
+          "chunk_id": "SA-04-07",
+          "section": "表單下載",
+          "content": "急難救助申請表件及流程：https://service.taipei/case-detail/AI031（未驗證）"
+        }
+      ]
+    },
+    {
+      "doc_id": "SA-05",
+      "name": "強化社會安全網－急難紓困方案（原馬上關懷）",
+      "business_category": "社會救助",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局（中央：衛生福利部方案）",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-11-09",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=7011FE50261D43B5",
+        "https://dosw.gov.taipei/cp.aspx?n=7011FE50261D43B5&s=ECB09CA2920D0D96"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-05-01",
+          "section": "受理單位（依對象）",
+          "content": "區公所受理：(1) 家庭成員死亡、失蹤、重傷病、失業或其他原因無法工作致生活陷困；(7) 其他因遭逢變故致家庭生活陷困\n社福中心受理：(2) 經濟因素有自殺之虞通報個案；(3) 經濟因素通報為脆弱家庭成員；(6) 申請福利未核准期間生活陷困\n家防中心受理：(4) 遭家暴、性侵經通報或庇護安置，緊急生活扶助金未核發期間"
+        },
+        {
+          "chunk_id": "SA-05-02",
+          "section": "補助內容",
+          "content": "家人死亡 1–3 萬；家人失蹤 1–2 萬；重傷病 1–3 萬；失業 1–3 萬；其他原因無法工作 1–2 萬；其他變故且無其他救助或保險給付 1–3 萬（6-2 上限2萬）\n事由限最近3個月內；同一事由以一次為限，經評估仍有需要最多再一次；可一次或分次發給"
+        },
+        {
+          "chunk_id": "SA-05-03",
+          "section": "應備文件",
+          "content": "申請書／通報表 1 份\n申請人身分證或戶籍證明文件\n申請事由證明（死亡、失蹤、重傷病、失業或無法工作證明）"
+        },
+        {
+          "chunk_id": "SA-05-04",
+          "section": "表單下載",
+          "content": "申請表 PDF：https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTY0OTUvMTE1NzE2LzJiMDA1ZDk0LTRiZjMtNGYxNS05ODg3LTZhMGExMmRkZjA0OS5wZGY%3d&n=55Sz6KuL5pu4LnBkZg%3d%3d&icon=..pdf\n認定表 PDF：https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTY0OTUvMTE1NzE2LzE4ZDIzNjFhLTA4MjAtNDcwNy1iNTUwLTdkMTE1YzQ1YzlmNC5wZGY%3d&n=6KqN5a6a6KGoLnBkZg%3d%3d&icon=..pdf"
+        },
+        {
+          "chunk_id": "SA-05-05",
+          "section": "法規依據",
+          "content": "衛生福利部「強化社會安全網－急難紓困實施方案」：https://dep.mohw.gov.tw/DOSAASW/cp-601-5107-103.html"
+        }
+      ]
+    },
+    {
+      "doc_id": "SA-06",
+      "name": "以工代賑（代賑工）",
+      "business_category": "社會救助",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-10-30",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=8A351A43EC0708BF",
+        "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL002872"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-06-01",
+          "section": "受理單位",
+          "content": "申請人親自至戶籍所在地區公所申請（自治條例第5條）；區公所負責登記、派工、工作金發放（第2條）。信義區分機 407"
+        },
+        {
+          "chunk_id": "SA-06-02",
+          "section": "申請資格",
+          "content": "設籍臺北市，16歲以上65歲以下有工作能力，且為本市列冊低收入戶或中低收入戶（第4條）"
+        },
+        {
+          "chunk_id": "SA-06-03",
+          "section": "補助內容",
+          "content": "每日工作4小時，每月以22日為原則（第10條）\n工作金依基本工資另定；每月工作金與獎勵金總額不超過基本工資（第11條）\n每年需重新申請"
+        },
+        {
+          "chunk_id": "SA-06-04",
+          "section": "申辦流程",
+          "content": "區公所依登記先後及低收入戶優先順序派工（第7條）\n每次派工最長一年，續任依社會局公告重新申請（第5條）\n擔任期限：未滿35歲累計最長1年；35–未滿55歲累計最長3年（第17條）\n曠工、請假過多可取消派工，6個月內不得重新申請（第14條）；拒絕就業輔導者不得再申請（第16條）"
+        },
+        {
+          "chunk_id": "SA-06-05",
+          "section": "法規依據",
+          "content": "臺北市市民以工代賑輔導自治條例（106/2/2修正）第2、4、5、7、10、11、14、16、17條\n臺北市市民以工代賑臨時工作金發放基準（FL083443）、臨時工工作獎勵金發放基準（FL083369）、請假及工作金給付作業規定（FL083370）"
+        },
+        {
+          "chunk_id": "SA-06-06",
+          "section": "應備文件",
+          "content": "頁面未載明"
+        }
+      ]
+    },
+    {
+      "doc_id": "SA-07",
+      "name": "低收入戶承租住宅租金補貼（115年度）",
+      "business_category": "社會救助（轉介：都發局）",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府都市發展局（信義區公所轉載）",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-01-02",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=FD22A91AD10BC5E5&sms=8C4AC1BB1FFB8E55&s=A97110ED090A847A"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "SA-07-01",
+          "section": "受理單位",
+          "content": "臺北市政府都市發展局（非社會課業務，應轉介）"
+        },
+        {
+          "chunk_id": "SA-07-02",
+          "section": "申請期間",
+          "content": "115年1月2日至115年12月31日"
+        },
+        {
+          "chunk_id": "SA-07-03",
+          "section": "申請方式",
+          "content": "都發局網站「網站寶箱 → 檔案下載 → 居住服務」下載申請表，或至臺北市租金補貼網線上申請 https://rent-allowance.udd.gov.taipei/"
+        },
+        {
+          "chunk_id": "SA-07-04",
+          "section": "申請資格",
+          "content": "頁面未載明"
+        }
+      ]
+    },
+    {
+      "doc_id": "EL-01",
+      "name": "中低收入老人生活津貼",
+      "business_category": "老人福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-10-07（應備文件分頁 115-05-06）",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=FCF3DAE98DDA289F",
+        "https://dosw.gov.taipei/cp.aspx?n=FCF3DAE98DDA289F&s=EF6F1DF87A8332D5"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "EL-01-01",
+          "section": "受理單位",
+          "content": "戶籍所在地區公所社會課（中央辦法第6條；信義區分機 408–415）"
+        },
+        {
+          "chunk_id": "EL-01-02",
+          "section": "申請資格",
+          "content": "年滿65歲，設籍並實際居住臺北市，最近一年居住國內超過183日\n未經政府公費收容安置；未入獄服刑、羈押或拘禁\n家庭總收入平均每人每月 ≤ 39,960 元（115年度）\n全家動產：單一人口 250 萬，每增一口加 25 萬\n全家土地及房屋價值 ≤ 992 萬元\n低收入戶或中低收入戶申請時，免審收入與財產（中央辦法第2條）"
+        },
+        {
+          "chunk_id": "EL-01-03",
+          "section": "補助內容",
+          "content": "每人每月總收入 ≤ 29,635 元：每月 8,329 元\n29,635 元 < 每人每月總收入 ≤ 39,960 元：每月 4,164 元\n同時領榮民就養給付者：每人每月 2,290 元（115年度）\n⚠ 中央辦法第5條為 7,759／3,879 元，臺北市標準較高，回答以臺北市頁面為準"
+        },
+        {
+          "chunk_id": "EL-01-04",
+          "section": "應備文件",
+          "content": "申請表\n申請人身分證正本\n新式戶口名簿影本（可查詢者免附）\n無戶籍人口身分文書\n更正核定通知書（如有）\n租賃契約或借住證明\n郵局或台北富邦銀行存摺封面影本\n其他：人口資料、收入財產異動資料、一個月內診斷證明書、身障證明影本、代申請人身分證明"
+        },
+        {
+          "chunk_id": "EL-01-05",
+          "section": "申辦流程",
+          "content": "填申請書並檢附證明文件向戶籍地區公所提出；未備齊者書面限期補正，逾期不予受理\n公所自備齊文件之日起 1 個月內完成調查及初審，報市府核定（中央辦法第6條）\n溯自備齊文件當月發給（第7條）；每年定期重新調查（第9條）\n資格變動或死亡，本人或繼承人應於15日內通知區公所（第11條）\n不服可於處分書送達次日起30日內向區公所或社會局申復"
+        },
+        {
+          "chunk_id": "EL-01-06",
+          "section": "法規依據",
+          "content": "老人福利法 第12條\n中低收入老人生活津貼發給辦法 第2、3、5、6、7、9、11、12條\n社會救助法 第5條（全家人口範圍）"
+        },
+        {
+          "chunk_id": "EL-01-07",
+          "section": "注意事項",
+          "content": "與身心障礙者生活補助僅得擇一領取（中央辦法第12條）"
+        }
+      ]
+    },
+    {
+      "doc_id": "EL-02",
+      "name": "重陽敬老禮金（115年）",
+      "business_category": "老人福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局老人福利科",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-11-17",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=2AD02270ED65CBDD"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "EL-02-01",
+          "section": "受理單位",
+          "content": "線上申請，或至各區公所社會課填寫紙本申請書（信義區公所 02-2723-9777 分機404）"
+        },
+        {
+          "chunk_id": "EL-02-02",
+          "section": "申請資格",
+          "content": "設籍臺北市，至重陽節當日已滿3個月（115年7月18日含當日前設籍）之長者"
+        },
+        {
+          "chunk_id": "EL-02-03",
+          "section": "補助內容",
+          "content": "65–84歲（原住民55–74歲）：1,500 元\n85–98歲（原住民75–88歲）：3,000 元\n99歲以上（原住民89歲以上）：10,000 元及禮品1份（由里幹事親送）\n年齡以115年12月31日前計算"
+        },
+        {
+          "chunk_id": "EL-02-04",
+          "section": "申辦流程",
+          "content": "已提供帳戶者自動匯款；匯款限長者本人帳戶，不可用18%優存、年金等專戶\n第二波匯款 116/1/14：申請期限 115/12/31\n未於115/12/31前申請補發者視為放棄（自治條例第6條）\n線上匯款同意書：https://welfare.gov.taipei/olds/Home"
+        },
+        {
+          "chunk_id": "EL-02-05",
+          "section": "法規依據",
+          "content": "臺北市重陽敬老禮金致送自治條例 第6條"
+        },
+        {
+          "chunk_id": "EL-02-06",
+          "section": "注意事項",
+          "content": "洽詢：1999 轉老人福利科 6966–6968"
+        }
+      ]
+    },
+    {
+      "doc_id": "EL-03",
+      "name": "敬老卡／愛心卡換發二代卡",
+      "business_category": "老人福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-12-10（信義區公所）；社會局新聞稿 115-06-30",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=F9310FA01019FE5A&sms=9ED59F0055130519&s=03D625055DAC7366",
+        "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&sms=72544237BBE4C5F6&s=EFF9CE431990FCDB"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "EL-03-01",
+          "section": "受理單位",
+          "content": "各區公所指定地點協助線上申請（信義區分機 401）"
+        },
+        {
+          "chunk_id": "EL-03-02",
+          "section": "補助內容",
+          "content": "自115年7月起敬老卡每月點數由 480 點調升為 600 點，首次刷卡自動匯入；新增臺北市聯醫「敬老健康守護方案」、萬芳/關渡醫院掛號費、YouBike 2.0E 前30分鐘免費等用途"
+        },
+        {
+          "chunk_id": "EL-03-03",
+          "section": "申辦流程",
+          "content": "南港區 115/12/15 起試辦；116/1/4 起全市依身分證字號尾數分批寄通知函\n收到通知後擇一：(1) 掃描通知函 QR Code 線上申請並上傳照片；(2) 郵寄申請（附1吋彩色照片與申請書）；(3) 至區公所指定地點由現場人員協助\n新卡掛號寄送；新卡開通前舊卡仍可使用，開通後舊卡停用"
+        },
+        {
+          "chunk_id": "EL-03-04",
+          "section": "注意事項",
+          "content": "換卡免費；勿提供銀行帳戶密碼或依陌生訊息操作網銀\n未收到通知函者無須自行到區公所\n諮詢：1999；悠遊卡二代卡專線 02-8259-1599"
+        }
+      ]
+    },
+    {
+      "doc_id": "EL-04",
+      "name": "老人全民健康保險費自付額補助",
+      "business_category": "老人福利／全民健保",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "114-05-19",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=6D3A43B0986E3EEB&sms=B7941F3DDA54291E&s=C94811477312C6E1"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "EL-04-01",
+          "section": "申請資格",
+          "content": "(一) 65–69歲中低收入老人；或\n(二) 同時符合：1. 年滿65歲（原住民55歲），中華民國國籍，連續設籍並實際居住本市滿1年，最近1年居住國內至少183天；2. 最近1年綜合所得總額未達申報標準或稅率未達20%（受扶養者以納稅義務人判斷）；3. 未獲政府健保自付額全額補助"
+        },
+        {
+          "chunk_id": "EL-04-02",
+          "section": "補助內容",
+          "content": "每人每月最高 826 元（以第6類自付額為限），健保費低於826元者核實補助"
+        },
+        {
+          "chunk_id": "EL-04-03",
+          "section": "應備文件（恢復補助時）",
+          "content": "稅率不符：最新年度綜合所得稅核定通知書；未報稅亦未被扶養者附綜所稅稅籍資料清單\n居住天數不符：入出國日期證明書或護照影本\n設籍不符：實際居住本市書面證明（如租賃契約）"
+        },
+        {
+          "chunk_id": "EL-04-04",
+          "section": "申辦流程",
+          "content": "社會局定期審核，原則免申請；因資格不符停補者，符合後自行檢附文件申請恢復，自符合當月起補助"
+        },
+        {
+          "chunk_id": "EL-04-05",
+          "section": "法規依據",
+          "content": "老人福利法 第22條\n老人參加全民健康保險無力負擔費用補助辦法（中央）第2、5、9條"
+        },
+        {
+          "chunk_id": "EL-04-06",
+          "section": "注意事項",
+          "content": "資格查詢：https://welfare.gov.taipei/sw/olds_search.aspx；1999 轉 1687"
+        }
+      ]
+    },
+    {
+      "doc_id": "EL-05",
+      "name": "協助中低收入老人修繕住屋補助",
+      "business_category": "老人福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-09-30",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=12347C47E1B178D4"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "EL-05-01",
+          "section": "受理單位",
+          "content": "頁面未載明（社會局委託伊甸基金會諮詢：臺北扶老 0800-894580）"
+        },
+        {
+          "chunk_id": "EL-05-02",
+          "section": "申請資格",
+          "content": "年滿65歲，設籍並實際居住本市6個月以上，且為列冊低收入戶、中低收入戶，或符合中低收入老人生活津貼或身障生活補助資格"
+        },
+        {
+          "chunk_id": "EL-05-03",
+          "section": "補助內容",
+          "content": "低收入戶、屋齡20年以上之中低收入戶或符合津貼資格者：每年每人最高 10 萬元\n屋齡未達20年：每年每人最高 8 萬元"
+        },
+        {
+          "chunk_id": "EL-05-04",
+          "section": "應備文件",
+          "content": "申請表\n修繕項目估價單\n施工前照片\n建物所有權狀影本\n104/1/1起未曾接受相關補助切結書\n屋主同意修繕書\n1年6個月以上租賃或借用契約書或同意書\n公共安全自負切結書\n住屋83/12/31前已存在之證明（房屋稅、水電費或航照）"
+        },
+        {
+          "chunk_id": "EL-05-05",
+          "section": "表單下載",
+          "content": "申請流程 PDF：https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvcHVibGljL0F0dGFjaG1lbnQvNjExMjE3MTU0NDkucGRm&n=NjExMjE3MTU0NDkucGRm&icon=..pdf&ccms_cs=1"
+        }
+      ]
+    },
+    {
+      "doc_id": "EL-06",
+      "name": "獨居老人訪查作業（115–116年）",
+      "business_category": "老人福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "衛生福利部／臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-07-24",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=FD22A91AD10BC5E5&sms=8C4AC1BB1FFB8E55&s=75BA407EC09BC53E"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "EL-06-01",
+          "section": "說明",
+          "content": "非申請制。衛福部要求115–116年針對戶籍為65歲以上單一生活戶者實地訪查，訪員填寫生活關懷表；符合列冊獨居長者需求者由社政單位後續服務"
+        },
+        {
+          "chunk_id": "EL-06-02",
+          "section": "法規依據",
+          "content": "衛福部115/2/13 衛授家字第1150860046號函；115年衛福部擴大獨居老人服務實施計畫"
+        }
+      ]
+    },
+    {
+      "doc_id": "DS-01",
+      "name": "身心障礙鑑定申請（初次／重新／到宅）",
+      "business_category": "身心障礙福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局、臺北市政府衛生局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-05-04",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=26BB4C5F2992FAFB"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "DS-01-01",
+          "section": "受理單位",
+          "content": "戶籍地區公所社會課（信義區分機 403）"
+        },
+        {
+          "chunk_id": "DS-01-02",
+          "section": "應備文件",
+          "content": "【初次】申請書；身分證正背面影本（未滿14歲附戶口名簿影本）；印章（或簽名）；最近3個月內1吋半身照片 3 張\n【重新鑑定】申請書；原身心障礙證明；身分證正背面影本；印章；3個月內1吋照片 2 張；障礙情況改變自行申請者另附3個月內診斷證明\n【到宅鑑定】申請書；身分證影本；印章；1吋照片 3 張；近6個月病歷摘要；3個月內診斷證明書（須符合全癱、24小時使用呼吸器等條件）\n委託他人代辦：另附受託人身分證明文件"
+        },
+        {
+          "chunk_id": "DS-01-03",
+          "section": "申辦流程",
+          "content": "區公所受理並開立鑑定表 → 至指定醫院鑑定 → 衛生局及社會局審查 → 戶籍地區公所發文通知結果 → 社會局需求評估中心辦理需求評估（民眾無須再另行申請）→ 核發身心障礙證明\n鑑定報告完成後10日內送衛生主管機關，再10日內核轉（身權法第6條）\n指定醫院名單：https://health.gov.taipei/News_Content.aspx?n=6CCCEED99BDE26B0&sms=7CAF6BD4D3E48630&s=1AD4F2271D2D59E8"
+        },
+        {
+          "chunk_id": "DS-01-04",
+          "section": "法規依據",
+          "content": "身心障礙者權益保障法 第6條（鑑定）、第7條（需求評估與核發證明）、第13條（異議：30日內書面申請重新鑑定，一次為限，負擔40%費用）、第14條（證明效期最長5年，屆滿前90日內申請重新鑑定）\n身心障礙者福利與服務需求評估及證明核發辦法（D0050050）"
+        },
+        {
+          "chunk_id": "DS-01-05",
+          "section": "注意事項",
+          "content": "身障等級由醫院鑑定與需求評估決定，區公所不判定等級（訪談發現民眾常誤解）\n社會局身障科 1999 轉 1358、1617、6964；診斷證明註記疑問洽衛生局 1999 轉 7083"
+        }
+      ]
+    },
+    {
+      "doc_id": "DS-02",
+      "name": "身心障礙證明補發／換發",
+      "business_category": "身心障礙福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-05-06",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=2211797EC3210D01"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "DS-02-01",
+          "section": "受理單位",
+          "content": "臺北市任一區公所社會課（不限戶籍地）"
+        },
+        {
+          "chunk_id": "DS-02-02",
+          "section": "申請資格",
+          "content": "持有效期內身心障礙證明，因遺失、滅失或破損不堪使用；本人、法定代理人或受託人"
+        },
+        {
+          "chunk_id": "DS-02-03",
+          "section": "應備文件",
+          "content": "申請書\n身分證正反面影本（未滿14歲附戶口名簿影本）\n3個月內1吋半身照片 1 張\n印章（或簽名）\n受託者另附受託人身分證明文件及印章"
+        },
+        {
+          "chunk_id": "DS-02-04",
+          "section": "注意事項",
+          "content": "修改基本資料請洽戶籍地社會局或區公所"
+        }
+      ]
+    },
+    {
+      "doc_id": "DS-03",
+      "name": "身心障礙者生活補助",
+      "business_category": "身心障礙福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-10-07（應備文件分頁 114-07-30）",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=C764A5808F9A3B08",
+        "https://dosw.gov.taipei/cp.aspx?n=C764A5808F9A3B08&s=F07CC253EA16024A"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "DS-03-01",
+          "section": "受理單位",
+          "content": "社會局頁面未載明；中央辦法第8條規定受理得委由區公所辦理，信義區公所分機表列社會課辦理（408–415）"
+        },
+        {
+          "chunk_id": "DS-03-02",
+          "section": "申請資格",
+          "content": "設籍並實際居住本市，最近一年居住國內超過183日\n領有本市核（換）發或註記之身心障礙證明\n未經政府公費收容安置\n家庭總收入平均每人每月 ≤ 39,960 元（115年度，消費支出1.5倍）\n動產：單一人口 200 萬，每增一口加 25 萬\n土地房屋合計 ≤ 992 萬"
+        },
+        {
+          "chunk_id": "DS-03-03",
+          "section": "補助內容",
+          "content": "列冊低收入戶：極重度／重度／中度 9,485 元；輕度 5,437 元（主動核發免申請）\n列冊中低收入戶：極重度／重度／中度 5,437 元；輕度 4,049 元（主動核發免申請）\n非列冊者：極重度／重度／中度 5,437 元；輕度 4,049 元\n⚠ 中央辦法第3條為 8,200／4,700／3,500 元，臺北市標準較高，回答以臺北市頁面為準"
+        },
+        {
+          "chunk_id": "DS-03-04",
+          "section": "應備文件",
+          "content": "申請表 1 份\n申請人身分證正本（14歲以下可附戶口名簿影本）\n應計算人口與申請人不同戶籍或設籍外縣市者：全家戶口名簿影本\n無戶籍人口身分文書\n更正核定通知書（如有）\n租賃或借住證明\n台北富邦或郵局存摺封面影本\n代申請人身分證明\n其他：人口資料、收入財產異動資料、一個月內診斷證明書正本、身障手冊影本"
+        },
+        {
+          "chunk_id": "DS-03-05",
+          "section": "申辦流程",
+          "content": "備齊文件之日起 1 個月內完成審核（中央辦法第6條）；溯至備齊文件當月生效（第7條）\n次月15日前撥付（第11條）；不服於接獲通知後15日內書面申復，一次為限（第9條）"
+        },
+        {
+          "chunk_id": "DS-03-06",
+          "section": "法規依據",
+          "content": "身心障礙者權益保障法 第71條\n身心障礙者生活補助費發給辦法 第2、3、5、6、7、8、9、11、14條"
+        },
+        {
+          "chunk_id": "DS-03-07",
+          "section": "注意事項",
+          "content": "與中低收入老人生活津貼僅得擇一（可申請差額）"
+        }
+      ]
+    },
+    {
+      "doc_id": "DS-04",
+      "name": "身心障礙者愛心悠遊卡／愛心陪伴悠遊卡",
+      "business_category": "身心障礙福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局、臺北市公共運輸處",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-11-27",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=98EA840859DF5D7F"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "DS-04-01",
+          "section": "受理單位",
+          "content": "臺北市各區公所（不限戶籍地），信義區分機 401；或台北服務通線上申請 https://service.taipei/case-detail/EO008（送出後7個工作日內至指定區公所領卡）"
+        },
+        {
+          "chunk_id": "DS-04-02",
+          "section": "申請資格",
+          "content": "愛心悠遊（一）卡：設籍且實際居住臺北市並領有身心障礙證明\n愛心陪伴悠遊卡：證明註記「必要陪伴者優惠措施」者，每人限1張"
+        },
+        {
+          "chunk_id": "DS-04-03",
+          "section": "補助內容",
+          "content": "每月 600 點（1點=1元），每月首次搭乘自動轉入；可用於公車（每段8點）、捷運（4折扣點）、臺鐵（單趟最高150點）、YouBike 等"
+        },
+        {
+          "chunk_id": "DS-04-04",
+          "section": "應備文件",
+          "content": "國民身分證正本\n身心障礙證明正本\n2吋彩色照片 1 張\n委任代辦：委任書及代辦人身分證"
+        },
+        {
+          "chunk_id": "DS-04-05",
+          "section": "法規依據",
+          "content": "臺北市政府115/6/15 府社老字第1153093911號公告"
+        },
+        {
+          "chunk_id": "DS-04-06",
+          "section": "注意事項",
+          "content": "限本人使用，非本人使用可能沒收並停權\n業務聯絡：(02)2727-4168#8223；(02)2720-8889#1546"
+        }
+      ]
+    },
+    {
+      "doc_id": "DS-05",
+      "name": "公益彩券經銷商資格審查證明（身心障礙者）",
+      "business_category": "身心障礙福利",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-06-18",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/News_Content.aspx?n=E76EE035FB30679A&sms=9DB69DA964B89A34&s=D0F8ABF11FA34306"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "DS-05-01",
+          "section": "受理單位",
+          "content": "戶籍地區公所社會課服務櫃臺（信義區分機 403），或社會局身障科（1999 轉 1561）；隨到隨辦"
+        },
+        {
+          "chunk_id": "DS-05-02",
+          "section": "應備文件",
+          "content": "公益彩券經銷商資格審查證明書（臺灣彩券網站下載或金融機構索取）\n身分證明文件\n身心障礙證明或手冊正本（驗畢歸還）"
+        },
+        {
+          "chunk_id": "DS-05-03",
+          "section": "注意事項",
+          "content": "經銷商申請本身向發行機構辦理；台灣彩券客服 0800-024-999；https://www.taiwanlottery.com/agency/join_us"
+        }
+      ]
+    },
+    {
+      "doc_id": "DS-06",
+      "name": "身心障礙者專用停車位識別證",
+      "business_category": "身心障礙福利（轉介：社會局）",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-05-08",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=411918B6262745BE"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "DS-06-01",
+          "section": "受理單位",
+          "content": "非區公所業務。臨櫃：市府聯合服務中心（市府路1號1樓）社會局39號櫃檯；線上：https://service.taipei/case-detail/AI016；郵寄：社會局身障科"
+        },
+        {
+          "chunk_id": "DS-06-02",
+          "section": "申請資格",
+          "content": "設籍本市且經需求評估為行動不便之身障者本人、配偶或一親等親屬，或同戶籍二親等以上親屬（以一人為限）"
+        },
+        {
+          "chunk_id": "DS-06-03",
+          "section": "應備文件",
+          "content": "申請表\n身障證明正背面影本\n駕照影本\n行照影本\n親屬申請附全戶戶口名簿影本\n計程車附執業登記證影本\n換發繳回舊證（無法繳回附切結書）"
+        },
+        {
+          "chunk_id": "DS-06-04",
+          "section": "處理期限",
+          "content": "臨櫃約1小時；網路/郵寄 8 日；需會外機關 12 日"
+        },
+        {
+          "chunk_id": "DS-06-05",
+          "section": "法規依據",
+          "content": "身心障礙者專用停車位設置管理辦法"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-01",
+      "name": "健保在區公所投保資格（第五類、第六類）",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "114-05-19",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=6D3A43B0986E3EEB&sms=B7941F3DDA54291E&s=DD7CC352204AC804"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-01-01",
+          "section": "受理單位",
+          "content": "信義區公所社會課（分機 404、405、406）"
+        },
+        {
+          "chunk_id": "HI-01-02",
+          "section": "申請資格",
+          "content": "須設籍信義區，並符合下列之一：\n(一) 無職業之榮民或榮民遺眷\n(二) 已成年、單身、無職業、無在學，且無成年子女或孫子女可依附\n(三) 夫妻均無職業，且無成年子女或孫子女可依附\n低收入戶成員為第五類，以戶籍地區公所為投保單位"
+        },
+        {
+          "chunk_id": "HI-01-03",
+          "section": "注意事項",
+          "content": "102/1/1前已在區公所投保之退休人員可續保；轉出後不得再以第六類身分回區公所投保"
+        },
+        {
+          "chunk_id": "HI-01-04",
+          "section": "法規依據",
+          "content": "全民健康保險法 第10條（第五、六類）、第15條（以戶籍地區公所為投保單位，3日內辦理投保）、第27條（第五類保費中央全額補助）"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-02",
+      "name": "健保轉入（加保）",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-03-11",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=6D3A43B0986E3EEB&sms=B7941F3DDA54291E&s=8387A62EE0955E80"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-02-01",
+          "section": "應備文件",
+          "content": "本人國民身分證正本\n原投保單位轉出單\n依身分另備：榮民證或榮民遺眷家戶代表證、在學證明、畢業證書、居留證或入出境許可證、除戶謄本、退伍令、出入監證明等\n委託他人：受託人證件"
+        },
+        {
+          "chunk_id": "HI-02-02",
+          "section": "保費",
+          "content": "當月月底前投保本所者計收全月保費；每人每月 826 元；被保險人及眷屬超過4口以4口計"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-03",
+      "name": "健保轉出、退保",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-03-11",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=6D3A43B0986E3EEB&sms=B7941F3DDA54291E&s=8D517C007DCD0458"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-03-01",
+          "section": "應備文件",
+          "content": "本人國民身分證正本（以眷屬身分投保者帶被保險人證件）\n服義務役：徵集令\n死亡：死亡證明或除戶謄本\n除籍：除戶謄本\n委託他人：受託人身分證及印章"
+        },
+        {
+          "chunk_id": "HI-03-02",
+          "section": "保費",
+          "content": "當月月底前轉出者，本所不計收當月保費；被保險人轉出時眷屬一併轉出"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-04",
+      "name": "健保卡遺失或損毀補換發",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-03-11",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=6D3A43B0986E3EEB&sms=B7941F3DDA54291E&s=09E0AB6DCB55877F"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-04-01",
+          "section": "應備文件",
+          "content": "當事人身分證\n2吋照片1張（兩年內、正面脫帽半身彩色、未戴有色眼鏡）\n工本費 200 元\n委託時受託人身分證"
+        },
+        {
+          "chunk_id": "HI-04-02",
+          "section": "辦理方式",
+          "content": "健保署臺北業務組現場製卡領卡\n郵局櫃檯代收，約5–7個工作天掛號寄達\n區公所代收（僅限投保於信義區公所之第五類、第六類）：開繳費單至超商或金融機構繳費（超商另收4元），約1週掛號寄達\n網路申辦：https://www.nhi.gov.tw/ch/cp-5066-95fb3-2676-1.html"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-05",
+      "name": "低收入戶健保費補助（福保）",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-11-17",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=EF289E2A67E2F007"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-05-01",
+          "section": "受理單位",
+          "content": "戶籍所在地區公所社會課"
+        },
+        {
+          "chunk_id": "HI-05-02",
+          "section": "補助內容",
+          "content": "全額補助健保費（衛福部直接撥付健保署）"
+        },
+        {
+          "chunk_id": "HI-05-03",
+          "section": "應備文件",
+          "content": "低收入戶公文\n原投保單位健保轉出單影本\n身分證（兒童攜戶口名簿）\n健保卡"
+        },
+        {
+          "chunk_id": "HI-05-04",
+          "section": "法規依據",
+          "content": "社會救助法 第19條；全民健康保險法 第27條"
+        },
+        {
+          "chunk_id": "HI-05-05",
+          "section": "注意事項",
+          "content": "1999 轉 2323"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-06",
+      "name": "中低收入戶健保費補助",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-11-17",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://dosw.gov.taipei/cp.aspx?n=2FDE53A3B92057AA"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-06-01",
+          "section": "補助內容",
+          "content": "自付額中央補助 1/2；18歲以下兒少全額；70歲以上中低收入長者中央全額"
+        },
+        {
+          "chunk_id": "HI-06-02",
+          "section": "申辦流程",
+          "content": "毋須申請，由社會局將名冊逕送健保署"
+        },
+        {
+          "chunk_id": "HI-06-03",
+          "section": "法規依據",
+          "content": "社會救助法 第19條"
+        }
+      ]
+    },
+    {
+      "doc_id": "HI-07",
+      "name": "健保出國停復保政策 Q&A",
+      "business_category": "全民健康保險",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "114-05-19",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=6D3A43B0986E3EEB&sms=B7941F3DDA54291E&s=42FD3B6BAB381D2F"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "HI-07-01",
+          "section": "說明",
+          "content": "依憲法法庭111年憲判字第19號判決，衛福部刪除出國停復保相關條文，以113年12月23日為失效基準日\n113/12/22（含）以前已辦停保者另有處理方式\n長期居國外之第六類保險對象可約定轉帳扣繳（設定約45個工作天，每月15日扣款），或健保署網路、APP、繳款單QR code、親友代繳"
+        },
+        {
+          "chunk_id": "HI-07-02",
+          "section": "法規依據",
+          "content": "全民健康保險法施行細則 第36條之1（相關）"
+        }
+      ]
+    },
+    {
+      "doc_id": "NP-01",
+      "name": "國民年金「所得未達一定標準」保費補助",
+      "business_category": "全民健康保險／國民年金",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "頁面附件 114-11-03 修",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=10A49DAF8EC7E634&sms=CBAC6CD29013A5F9&s=9D8865E075707C22",
+        "https://dosw.gov.taipei/cp.aspx?n=E6BC123FA1BF1A3A"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "NP-01-01",
+          "section": "受理單位",
+          "content": "信義區公所社會課 國民年金（分機 417）"
+        },
+        {
+          "chunk_id": "NP-01-02",
+          "section": "申請資格",
+          "content": "國民年金被保險人，25歲以上未滿65歲，設籍臺北市，非低收／中低收入戶，非中度以上身障者"
+        },
+        {
+          "chunk_id": "NP-01-03",
+          "section": "補助內容",
+          "content": "每人每月 < 最低生活費1.5倍且 ≤ 平均消費支出1倍：補助 70%\n每人每月 < 最低生活費2倍且 ≤ 平均消費支出1.5倍：補助 55%"
+        },
+        {
+          "chunk_id": "NP-01-04",
+          "section": "應備文件",
+          "content": "申請書（本人簽名或蓋章，區公所領取或下載）\n本人國民身分證正本\n委託辦理：受託人證件、委任書\n全家人口新式戶口名簿\n其他證明（薪資、在學、診斷證明、身障手冊等）"
+        },
+        {
+          "chunk_id": "NP-01-05",
+          "section": "申辦流程",
+          "content": "以檢附完整資料之日為受理日，審核通過後溯自受理月份核定"
+        },
+        {
+          "chunk_id": "NP-01-06",
+          "section": "法規依據",
+          "content": "國民年金法 第12條第1項第2款\n國民年金法施行細則 第13條第1項\n社會救助法 第5-1條"
+        },
+        {
+          "chunk_id": "NP-01-07",
+          "section": "表單下載",
+          "content": "資格申請書（114.11.03修）：https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzE3L3JlbGZpbGUvNjU1ODUvOTQxNzA3NS9kYmQ5ODBmYy1mM2Y0LTRmZGQtYmE4YS03NDViMTg3NDQ4Y2IucGRm&n=KDExNC4xMS4wM%2bS%2frinoh7rljJfluILlnIvmsJHlubTph5Hooqvkv53pmqrkurrmiYDlvpfmnKrpgZTkuIDlrprmqJnmupbos4fmoLznlLPoq4vmm7gucGRm&icon=..pdf\n資格異動申請書：https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzE3L3JlbGZpbGUvNjU1ODUvOTQxNzA3NS80YjE3NDhkMS1mZTFlLTQ5NDAtYWE4Ni01Y2M5MzM1Mzc0ZTUucGRm&n=6Ie65YyX5biC5ZyL5rCR5bm06YeR6KKr5L%2bd6Zqq5Lq65omA5b6X5pyq6YGU5LiA5a6a5qiZ5rqW6LOH5qC855Ww5YuV55Sz6KuL5pu4LnBkZg%3d%3d&icon=..pdf"
+        },
+        {
+          "chunk_id": "NP-01-08",
+          "section": "注意事項",
+          "content": "遷出他縣市須註銷；配合定期清查；隱匿或不實須負法律責任"
+        }
+      ]
+    },
+    {
+      "doc_id": "NP-02",
+      "name": "國民年金保費補助（低收、中低收、身障）",
+      "business_category": "全民健康保險／國民年金",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "勞動部勞工保險局（保險人）／臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "國民年金法 109-06-03",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050152",
+        "https://dosw.gov.taipei/Content_List.aspx?n=AC42C1BBCBA9DA83"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "NP-02-01",
+          "section": "補助內容",
+          "content": "低收入戶：直轄市政府全額負擔\n中低收入戶：自付30%，市府負擔70%\n身障者：極重度、重度中央全額；中度自付30%；輕度自付45%\n其餘被保險人：自付60%，中央40%"
+        },
+        {
+          "chunk_id": "NP-02-02",
+          "section": "法規依據",
+          "content": "國民年金法 第12條"
+        },
+        {
+          "chunk_id": "NP-02-03",
+          "section": "注意事項",
+          "content": "勞保局國民年金專線 02-2396-1266 分機 6066"
+        }
+      ]
+    },
+    {
+      "doc_id": "CD-01",
+      "name": "社區發展協會（籌組立案、信義區名冊）",
+      "business_category": "社區發展",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "臺北市政府社會局／臺北市信義區公所",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "115-08-25（名冊 115-08-24 更新）",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://xydo.gov.taipei/News_Content.aspx?n=EBE639531B89821A&sms=2A7357754D566138&s=1E2026B56CD0E005",
+        "https://dosw.gov.taipei/Content_List.aspx?n=1A367262DB1DF3E7"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "CD-01-01",
+          "section": "受理單位",
+          "content": "信義區公所社會課（分機 405）；主管機關社會局人民團體科（1999 轉 1604）"
+        },
+        {
+          "chunk_id": "CD-01-02",
+          "section": "說明",
+          "content": "信義區共 30 個社區發展協會，名冊見「社區發展協會名冊.csv」"
+        },
+        {
+          "chunk_id": "CD-01-03",
+          "section": "表單下載",
+          "content": "申請籌組文件：https://dosw.gov.taipei/cp.aspx?n=5C38ABFC7459610B（未驗證內容）\n申請成立文件格式與範例：https://dosw.gov.taipei/cp.aspx?n=4D9DC406A69EBB60（未驗證內容）"
+        },
+        {
+          "chunk_id": "CD-01-04",
+          "section": "法規依據",
+          "content": "社區發展工作綱要（全國法規資料庫未查得條文，待補）；人民團體法"
+        }
+      ]
+    },
+    {
+      "doc_id": "CD-02",
+      "name": "社區照顧關懷據點",
+      "business_category": "社區發展",
+      "doc_type": "申請須知（網頁擷取）",
+      "issuer": "衛生福利部社會及家庭署／臺北市政府社會局",
+      "public_level": "公開",
+      "version": {
+        "source_data_updated": "頁面未載明",
+        "retrieved": "2026-12-10",
+        "effective_date": "待知識庫管理者確認",
+        "next_review_date": "2027-01-15（年度標準更新後）",
+        "status": "草稿（待審核）"
+      },
+      "source_urls": [
+        "https://ccare.sfaa.gov.tw/"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "CD-02-01",
+          "section": "受理單位",
+          "content": "信義區公所社會課（分機 402、404、405、407）"
+        },
+        {
+          "chunk_id": "CD-02-02",
+          "section": "說明",
+          "content": "設置與補助細節尚未取得官方頁面，待補（建議訪談社會課承辦人）"
+        }
+      ]
+    }
+  ],
+  "laws": [
+    {
+      "名稱": "社會救助法",
+      "類別": "中央法律",
+      "最新修正日期(民國)": "104-12-30",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050078",
+      "社會課相關條次": "第4、4-1、5、5-1、10、13、18、19、21、24條"
+    },
+    {
+      "名稱": "社會救助法施行細則",
+      "類別": "中央命令",
+      "最新修正日期(民國)": "111-11-23",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050079",
+      "社會課相關條次": "第2、5、12、13條"
+    },
+    {
+      "名稱": "老人福利法",
+      "類別": "中央法律",
+      "最新修正日期(民國)": "114-08-01",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050037",
+      "社會課相關條次": "第11、12、22條"
+    },
+    {
+      "名稱": "中低收入老人生活津貼發給辦法",
+      "類別": "中央命令",
+      "最新修正日期(民國)": "110-11-09",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050045",
+      "社會課相關條次": "第2、5、6、7、9、11、12條"
+    },
+    {
+      "名稱": "身心障礙者權益保障法",
+      "類別": "中央法律",
+      "最新修正日期(民國)": "114-08-01",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046",
+      "社會課相關條次": "第6、7、13、14、71條"
+    },
+    {
+      "名稱": "身心障礙者生活補助費發給辦法",
+      "類別": "中央命令",
+      "最新修正日期(民國)": "108-12-27",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050189",
+      "社會課相關條次": "第2、3、5、6、7、8、9、11條"
+    },
+    {
+      "名稱": "身心障礙者福利與服務需求評估及證明核發辦法",
+      "類別": "中央命令",
+      "最新修正日期(民國)": "112-05-26",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050050",
+      "社會課相關條次": "（條文未讀取）"
+    },
+    {
+      "名稱": "全民健康保險法",
+      "類別": "中央法律",
+      "最新修正日期(民國)": "112-06-28",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001",
+      "社會課相關條次": "第10、15、27、49、99條"
+    },
+    {
+      "名稱": "老人參加全民健康保險無力負擔費用補助辦法",
+      "類別": "中央命令",
+      "最新修正日期(民國)": "101-12-24",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050174",
+      "社會課相關條次": "第2、5、9、11條"
+    },
+    {
+      "名稱": "國民年金法",
+      "類別": "中央法律",
+      "最新修正日期(民國)": "109-06-03",
+      "網址": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050152",
+      "社會課相關條次": "第4、6、12條"
+    },
+    {
+      "名稱": "臺北市市民以工代賑輔導自治條例",
+      "類別": "臺北市自治條例",
+      "最新修正日期(民國)": "106-02-02",
+      "網址": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL002872",
+      "社會課相關條次": "第2、4、5、7、10、11、14、16、17條"
+    },
+    {
+      "名稱": "臺北市急難救助金核發作業要點暨給付標準表",
+      "類別": "臺北市行政規則",
+      "最新修正日期(民國)": "110-12-29",
+      "網址": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL002892",
+      "社會課相關條次": "（條文未讀取）"
+    },
+    {
+      "名稱": "臺北市重陽敬老禮金致送自治條例",
+      "類別": "臺北市自治條例",
+      "最新修正日期(民國)": "未取得",
+      "網址": "laws.gov.taipei（403 無法讀取）",
+      "社會課相關條次": "第6條（社會局頁面引用）"
+    },
+    {
+      "名稱": "身心障礙者專用停車位設置管理辦法",
+      "類別": "中央命令",
+      "最新修正日期(民國)": "未取得",
+      "網址": "",
+      "社會課相關條次": "（社會局頁面引用）"
+    },
+    {
+      "名稱": "臺北市各區公所組織規程",
+      "類別": "臺北市自治規則",
+      "最新修正日期(民國)": "未取得",
+      "網址": "laws.gov.taipei（403 無法讀取）",
+      "社會課相關條次": "社會課掌理事項（企劃書1.1引用）"
+    }
+  ],
+  "referrals": [
+    {
+      "問題類型": "國民年金保費、給付、繳費",
+      "權責單位": "勞動部勞工保險局",
+      "聯絡方式": "02-2396-1266 分機6066",
+      "對應項目": "國民年金法第4條"
+    },
+    {
+      "問題類型": "健保卡現場製卡、非第五/六類投保",
+      "權責單位": "衛福部中央健康保險署臺北業務組",
+      "聯絡方式": "（未取得）",
+      "對應項目": "https://www.nhi.gov.tw/"
+    },
+    {
+      "問題類型": "低收入戶租金補貼、社會住宅",
+      "權責單位": "臺北市政府都市發展局",
+      "聯絡方式": "https://rent-allowance.udd.gov.taipei/",
+      "對應項目": "SA-07"
+    },
+    {
+      "問題類型": "身障鑑定診斷證明註記疑義",
+      "權責單位": "臺北市政府衛生局",
+      "聯絡方式": "1999 轉 7083",
+      "對應項目": "DS-01"
+    },
+    {
+      "問題類型": "身障生活補助、證明、停車證",
+      "權責單位": "社會局身心障礙者福利科",
+      "聯絡方式": "1999 轉 1358／1617／6964",
+      "對應項目": "DS-01、DS-06"
+    },
+    {
+      "問題類型": "身障者停車位識別證",
+      "權責單位": "市府聯合服務中心 社會局39號櫃檯",
+      "聯絡方式": "臺北市信義區市府路1號1樓",
+      "對應項目": "DS-06"
+    },
+    {
+      "問題類型": "低收／中低收審核、標準",
+      "權責單位": "社會局社會救助科",
+      "聯絡方式": "1999 轉 1609",
+      "對應項目": "SA-01"
+    },
+    {
+      "問題類型": "重陽禮金、敬老卡",
+      "權責單位": "社會局老人福利科",
+      "聯絡方式": "1999 轉 6966–6968",
+      "對應項目": "EL-02"
+    },
+    {
+      "問題類型": "老人健保自付額補助資格",
+      "權責單位": "社會局",
+      "聯絡方式": "1999 轉 1687",
+      "對應項目": "EL-04"
+    },
+    {
+      "問題類型": "低收入戶健保費補助",
+      "權責單位": "社會局",
+      "聯絡方式": "1999 轉 2323",
+      "對應項目": "HI-05"
+    },
+    {
+      "問題類型": "社區發展協會主管",
+      "權責單位": "社會局人民團體科",
+      "聯絡方式": "1999 轉 1604",
+      "對應項目": "CD-01"
+    },
+    {
+      "問題類型": "急難紓困－自殺之虞、脆弱家庭、福利未核准期間",
+      "權責單位": "社會局各社會福利服務中心",
+      "聯絡方式": "（未取得）",
+      "對應項目": "SA-05"
+    },
+    {
+      "問題類型": "急難紓困－家暴、性侵",
+      "權責單位": "臺北市家庭暴力暨性侵害防治中心",
+      "聯絡方式": "（未取得）",
+      "對應項目": "SA-05"
+    },
+    {
+      "問題類型": "急難救助－車資返鄉",
+      "權責單位": "中正、萬華、松山、南港區公所；夜間假日洽車站派出所",
+      "聯絡方式": "",
+      "對應項目": "SA-04"
+    },
+    {
+      "問題類型": "敬老卡二代卡換發",
+      "權責單位": "悠遊卡公司",
+      "聯絡方式": "02-8259-1599",
+      "對應項目": "EL-03"
+    },
+    {
+      "問題類型": "愛心悠遊卡",
+      "權責單位": "臺北市公共運輸處／社會局",
+      "聯絡方式": "(02)2727-4168#8223",
+      "對應項目": "DS-04"
+    },
+    {
+      "問題類型": "公益彩券經銷商",
+      "權責單位": "台灣彩券",
+      "聯絡方式": "0800-024-999",
+      "對應項目": "DS-05"
+    },
+    {
+      "問題類型": "老人居家修繕補助諮詢",
+      "權責單位": "伊甸基金會 臺北扶老專線",
+      "聯絡方式": "0800-894580",
+      "對應項目": "EL-05"
+    },
+    {
+      "問題類型": "市政通用諮詢",
+      "權責單位": "臺北市民當家熱線",
+      "聯絡方式": "1999（外縣市 02-2720-8889）",
+      "對應項目": ""
+    }
+  ],
+  "community_associations": {
+    "source": "臺北市信義區社區發展協會名冊（115/08/24 更新），信義區公所網站附件",
+    "rows": [
+      {
+        "編號": 1,
+        "名稱": "雙和社區發展協會",
+        "組織區域(里)": "雙和",
+        "會址(臺北市信義區)": "吳興街284巷24弄12號",
+        "電話": "2738-1447"
+      },
+      {
+        "編號": 2,
+        "名稱": "三惠社區發展協會",
+        "組織區域(里)": "三張、惠安",
+        "會址(臺北市信義區)": "吳興街281巷12號",
+        "電話": "2722-2828（三張里辦公處）"
+      },
+      {
+        "編號": 3,
+        "名稱": "五分埔社區發展協會",
+        "組織區域(里)": "四維、四育、永吉",
+        "會址(臺北市信義區)": "永吉路517巷1弄10號",
+        "電話": "2764-1381"
+      },
+      {
+        "編號": 4,
+        "名稱": "瑠公社區發展協會",
+        "組織區域(里)": "中行、中坡、大仁、大道",
+        "會址(臺北市信義區)": "忠孝東路5段790巷59弄19號4樓",
+        "電話": "0937-087584"
+      },
+      {
+        "編號": 5,
+        "名稱": "三犁社區發展協會",
+        "組織區域(里)": "三犁",
+        "會址(臺北市信義區)": "信義路5段150巷10號2樓之1",
+        "電話": "0987-559530"
+      },
+      {
+        "編號": 6,
+        "名稱": "永安社區發展協會",
+        "組織區域(里)": "廣居、安康",
+        "會址(臺北市信義區)": "松隆路282之2號5樓",
+        "電話": "2723-8588"
+      },
+      {
+        "編號": 7,
+        "名稱": "景勤社區發展協會",
+        "組織區域(里)": "景勤、景新、景聯、嘉興",
+        "會址(臺北市信義區)": "吳興街156巷19號1樓",
+        "電話": "2738-6138"
+      },
+      {
+        "編號": 8,
+        "名稱": "五全社區發展協會",
+        "組織區域(里)": "六藝、五常、五全、富台",
+        "會址(臺北市信義區)": "永吉路278巷1弄13號",
+        "電話": "2762-0007（五全里辦公處）"
+      },
+      {
+        "編號": 9,
+        "名稱": "景聯社區發展協會",
+        "組織區域(里)": "景勤、景新、景聯、嘉興",
+        "會址(臺北市信義區)": "吳興街106巷9號2樓",
+        "電話": "2737-0088"
+      },
+      {
+        "編號": 10,
+        "名稱": "挹翠社區發展協會",
+        "組織區域(里)": "泰和、六合",
+        "會址(臺北市信義區)": "紫雲街23號1樓",
+        "電話": "2722-8636"
+      },
+      {
+        "編號": 11,
+        "名稱": "泰和社區發展協會",
+        "組織區域(里)": "泰和、六合",
+        "會址(臺北市信義區)": "松仁路308巷63號",
+        "電話": "8786-2076"
+      },
+      {
+        "編號": 12,
+        "名稱": "黎平社區發展協會",
+        "組織區域(里)": "黎順、黎平",
+        "會址(臺北市信義區)": "和平東路3段435巷32之4號4樓",
+        "電話": "2732-2481、2732-2504"
+      },
+      {
+        "編號": 13,
+        "名稱": "雅祥社區發展協會",
+        "組織區域(里)": "雅祥",
+        "會址(臺北市信義區)": "永吉路127巷21號",
+        "電話": "2765-9746"
+      },
+      {
+        "編號": 14,
+        "名稱": "雙春社區發展協會",
+        "組織區域(里)": "永春、長春",
+        "會址(臺北市信義區)": "松山路294號2樓",
+        "電話": "2769-5123、0928-226018"
+      },
+      {
+        "編號": 15,
+        "名稱": "松菸社區發展協會",
+        "組織區域(里)": "新仁",
+        "會址(臺北市信義區)": "忠孝東路4段553巷32弄1號5樓",
+        "電話": "2764-8030"
+      },
+      {
+        "編號": 16,
+        "名稱": "大道社區發展協會",
+        "組織區域(里)": "中行、中坡、大仁、大道",
+        "會址(臺北市信義區)": "忠孝東路5段790巷23弄12號2樓",
+        "電話": "0933-720485、2726-7933"
+      },
+      {
+        "編號": 17,
+        "名稱": "安康社區發展協會",
+        "組織區域(里)": "安康、廣居",
+        "會址(臺北市信義區)": "虎林街232巷63號",
+        "電話": "0928-230778、2726-5675"
+      },
+      {
+        "編號": 18,
+        "名稱": "松友社區發展協會",
+        "組織區域(里)": "松友、松光、松隆、國業",
+        "會址(臺北市信義區)": "信義路6段76巷2弄22號",
+        "電話": "2346-6669"
+      },
+      {
+        "編號": 19,
+        "名稱": "微笑長春社區發展協會",
+        "組織區域(里)": "永春、長春",
+        "會址(臺北市信義區)": "虎林街120巷156號2樓",
+        "電話": "2766-0363"
+      },
+      {
+        "編號": 20,
+        "名稱": "敦厚社區發展協會",
+        "組織區域(里)": "敦厚",
+        "會址(臺北市信義區)": "永吉路30巷102弄14號",
+        "電話": "0910-002203"
+      },
+      {
+        "編號": 21,
+        "名稱": "中行社區發展協會",
+        "組織區域(里)": "中行",
+        "會址(臺北市信義區)": "福德街268巷32號",
+        "電話": "0987-445009"
+      },
+      {
+        "編號": 22,
+        "名稱": "永春社區發展協會",
+        "組織區域(里)": "永春",
+        "會址(臺北市信義區)": "松山路243之4號",
+        "電話": "0910-150308"
+      },
+      {
+        "編號": 23,
+        "名稱": "六合泰和社區發展協會",
+        "組織區域(里)": "六合、泰和",
+        "會址(臺北市信義區)": "松仁路240巷19號3樓",
+        "電話": "0975-778025"
+      },
+      {
+        "編號": 24,
+        "名稱": "黎順社區發展協會",
+        "組織區域(里)": "黎順、黎平",
+        "會址(臺北市信義區)": "崇德街15號",
+        "電話": "0911-309645、2377-0037"
+      },
+      {
+        "編號": 25,
+        "名稱": "忠駝社區發展協會",
+        "組織區域(里)": "西村",
+        "會址(臺北市信義區)": "基隆路一段380巷4號1樓",
+        "電話": "0933-847298"
+      },
+      {
+        "編號": 26,
+        "名稱": "松德社區發展協會",
+        "組織區域(里)": "國業、松光、中坡、松友、安康",
+        "會址(臺北市信義區)": "虎林街222巷15號",
+        "電話": "0912-270637"
+      },
+      {
+        "編號": 27,
+        "名稱": "興雅祥社區發展協會",
+        "組織區域(里)": "雅祥",
+        "會址(臺北市信義區)": "基隆路1段35巷9弄2號1樓",
+        "電話": "0933-162191"
+      },
+      {
+        "編號": 28,
+        "名稱": "松信社區發展協會",
+        "組織區域(里)": "景勤、景聯、景新、嘉興",
+        "會址(臺北市信義區)": "吳興街156巷67號",
+        "電話": "0961-567893"
+      },
+      {
+        "編號": 29,
+        "名稱": "四育社區發展協會",
+        "組織區域(里)": "四育、永吉、四維",
+        "會址(臺北市信義區)": "虎林街40巷8號",
+        "電話": "0937-080019"
+      },
+      {
+        "編號": 30,
+        "名稱": "興雅社區發展協會",
+        "組織區域(里)": "興雅",
+        "會址(臺北市信義區)": "基隆路一段143號3樓之3",
+        "電話": "0937-086546"
+      }
+    ]
+  }
+}
