@@ -1,3 +1,7 @@
+# OpenAI 版本部署
+
+將本資料夾內容上傳到原本 GitHub 儲存庫覆蓋同名檔案。Vercel → Settings → Environment Variables 新增 OPENAI_API_KEY；OPENAI_MODEL 可選，預設 gpt-6.1-terra。設定 Production，之後重新部署（Redeploy）。不再需要 ANTHROPIC_API_KEY 或 ANTHROPIC_MODEL。金鑰不要上傳 GitHub。
+
 # 信義區公所社會課 服務小幫手
 
 給長輩用的社會課問答聊天機器人。使用者可以點分類，也可以直接打字發問；系統只會根據 `kb.json` 知識庫裡的資料，用 LLM 改寫成白話回答，並提供「看更詳細的說明」。
@@ -8,7 +12,7 @@
 |---|---|
 | `index.html` | 網頁本體（前端，含檢索、畫面、數字檢查） |
 | `kb.json` | 知識庫（由 `tools/make_kb.py` 產生） |
-| `api/chat.js` | 後端：呼叫 Claude API（API 金鑰只放在這裡的環境變數） |
+| `api/chat.js` | 後端：呼叫 OpenAI API（API 金鑰只放在這裡的環境變數） |
 | `vercel.json`、`package.json` | Vercel 部署設定 |
 | `data/` | 原始知識庫資料（knowledge_base.json、faq_seed.csv） |
 | `tools/make_kb.py` | 把 `data/` 轉成 `kb.json` |
@@ -38,8 +42,8 @@ git remote add origin https://github.com/你的帳號/xinyi-social-helper.git
 git push -u origin main
 ```
 
-### 2. 取得 Claude API 金鑰
-到 https://console.anthropic.com/ 註冊 → API Keys → Create Key，複製下來（`sk-ant-...`）。
+### 2. 取得 OpenAI API 金鑰
+到 https://platform.openai.com/api-keys 註冊 → API Keys → Create Key，複製下來（`你的 OpenAI API Key`）。
 ⚠ 金鑰**不要**寫進任何檔案、不要 commit 到 GitHub。
 
 ### 3. 用 Vercel 部署
@@ -47,8 +51,8 @@ git push -u origin main
 2. 「Add New… → Project」→ 選剛剛的 repo → Import。
 3. Framework Preset 選 **Other**，Build Command 和 Output Directory 留空。
 4. 展開 **Environment Variables**，新增：
-   - `ANTHROPIC_API_KEY` = 你的金鑰
-   - （選填）`ANTHROPIC_MODEL` = 要用的模型，預設 `claude-haiku-5-5`（快又便宜）
+   - `OPENAI_API_KEY` = 你的金鑰
+   - （選填）`OPENAI_MODEL` = 要用的模型，預設 `gpt-6.1-terra`（可依帳號權限更換）
    - （選填）`RATE_PER_MIN` = 每個 IP 每分鐘最多問幾次，預設 15
 5. 按 Deploy，完成後會得到網址，例如 `https://xinyi-social-helper.vercel.app`。
 
@@ -92,5 +96,5 @@ python3 tools/make_kb.py data kb.json
 
 ## 注意
 - 知識庫目前標示為「草稿（待審核）」，正式上線前應由公所核對；部分數字為 115 年度。
-- Claude API 依用量計費，請在 Anthropic Console 設定每月花費上限。
+- OpenAI API 依用量計費，請在 OpenAI Platform 設定用量預算與通知；預算通知不一定會自動停止請求。
 - 語音輸入、朗讀功能只在 claude.ai 版可用，部署到外部網站時按鈕會自動隱藏。

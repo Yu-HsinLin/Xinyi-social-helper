@@ -7,7 +7,7 @@ const KB = JSON.parse(readFileSync(new URL('../kb.json', import.meta.url), 'utf8
 const CHUNKS = {};
 for (const d of KB.docs) for (const c of d.chunks) CHUNKS[c.id] = { d, c };
 
-const MODEL = process.env.ANTHROPIC_MODEL || 'claude-haiku-5-5';
+const MODEL = process.env.OPENAI_MODEL || 'gpt-6.1-terra';
 const ALLOW_ORIGIN = process.env.ALLOW_ORIGIN || ''; // 前端放 GitHub Pages 時填 https://你的帳號.github.io
 
 // 很簡單的每個 IP 每分鐘次數限制（同一台函式實例內有效）
@@ -57,7 +57,7 @@ export default async function handler(req, res) {
   }
   if (req.method === 'OPTIONS') return res.status(204).end();
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
-  if (!process.env.ANTHROPIC_API_KEY) return res.status(503).json({ error: '尚未設定 ANTHROPIC_API_KEY' });
+  if (!process.env.OPENAI_API_KEY) return res.status(503).json({ error: '尚未設定 OPENAI_API_KEY' });
 
   const ip = (req.headers['x-forwarded-for'] || '').split(',')[0] || 'x';
   if (limited(ip)) return res.status(429).json({ error: 'too many' });
@@ -72,24 +72,31 @@ export default async function handler(req, res) {
   if (!q || !ids.length) return res.status(400).json({ error: 'bad request' });
 
   try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
+    const r = await fetch('https://api.openai.com/v1/responses', {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
-        'x-api-key': process.env.ANTHROPIC_API_KEY,
-        'anthropic-version': '2023-06-01',
+        'Authorization': `Bearer ${process.env.OPENAI_API_KEY}`,
       },
+      signal: AbortSignal.timeout(25000),
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 1200,
-        temperature: 0,
-        messages: [{ role: 'user', content: buildPrompt(q, ids, history, why) }],
+        max_output_tokens: 2400,
+        store: false,
+        reasoning: { effort: 'none' },
+        text: { format: { type: 'json_object' } },
+        input: [{ role: 'user', content: buildPrompt(q, ids, history, why) }],
       }),
     });
     if (r.status === 429) return res.status(429).json({ error: 'upstream busy' });
     if (!r.ok) return res.status(502).json({ error: 'upstream ' + r.status });
     const data = await r.json();
-    const text = (data.content || []).map(x => x.text || '').join('');
+    if (data.status !== 'completed') throw new Error('incomplete response');
+    const text = (data.output || [])
+      .filter(item => item.type === 'message')
+      .flatMap(item => item.content || [])
+      .filter(item => item.type === 'output_text')
+      .map(item => item.text || '').join('');
     const json = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
     return res.status(200).json(json);
   } catch (e) {
